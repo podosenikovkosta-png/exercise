@@ -1,0 +1,15 @@
+<button class="btn">Нажми меня</button>
+
+<p>Новое рандомное число: <span class="new">0</span></p>
+<p>В сумме: <span class="summ"></span></p>
+<script>
+	let score = 0;
+			document.querySelector(".btn").onclick = function(){
+			let rand =Math.random()*10;
+			let round = Math.round(rand);
+			score = score + round;
+			document.querySelector(".summ").innerHTML = score;
+            document.querySelector(".new").innerHTML = round;
+		}
+	
+</script>
